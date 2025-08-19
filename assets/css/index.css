@@ -1,0 +1,353 @@
+@import url("https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Titillium+Web:wght@200;300;400;600&display=swap");
+/* Fonts */
+.titillium-web-extralight {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+.titillium-web-light {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+.titillium-web-regular {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.titillium-web-semibold {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+/* <weight>: Use a value from 200 to 1000 */
+.inconsolata {
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+/* <weight>: Use a value from 200 to 1000 */
+.nunito {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+:root {
+  --yellow: #ffb400;
+  --black: #2b2b2b;
+  --light-blue: #f0f0f6;
+  --white: #fff;
+}
+body {
+  line-height: 1.5;
+  --webkit-font-smoothing: antialiased;
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: normal;
+  font-variation-settings: "wdth" 100;
+  background-color: var(--light-blue);
+}
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  transition: all ease-in-out 0.3s;
+}
+ul {
+  padding-left: 0;
+}
+html {
+  font-size: 14px;
+}
+/* Cache par défaut toutes les sections qui ont la classe "hidden" */
+.hidden {
+  display: none;
+}
+/* Profile */
+.social-media {
+  list-style: none;
+}
+.social-media a {
+  color: var(--black);
+  font-size: 1rem;
+  /* display: block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px; */
+  padding: 5px;
+  text-align: center;
+  border-radius: 5px;
+}
+.social-media a:hover {
+  background-color: var(--yellow);
+}
+.nav-link.active {
+  background-color: var(--yellow);
+}
+.navigation {
+  width: 95px;
+  top: 20%;
+}
+aside {
+  width: 310px;
+}
+/* Personals Informations */
+.table {
+  border-collapse: separate;
+  border-spacing: 0px 5px;
+}
+.table td {
+  padding: 0px 5px;
+  background-color: transparent;
+}
+.table tr td:first-child {
+  background-color: var(--yellow);
+}
+/* Languages */
+progress {
+  /* Retire le style par défaut pour mieux le customiser */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  height: 4px;
+  border: 1px solid var(--yellow);
+  border-radius: 12.5px;
+  background-color: var(--white);
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+/* Styles de la barre de progression pour Webkit (Chrome, Safari, Edge) */
+progress::-webkit-progress-bar {
+  background-color: #e0e7ff; /* Couleur de l'arrière-plan */
+  border-radius: 12.5px;
+}
+progress::-webkit-progress-value {
+  background-color: var(--yellow); /* Couleur de la partie remplie */
+  border-radius: 12.5px;
+  transition: width 0.5s ease-in-out;
+}
+/* Styles de la barre de progression pour Firefox */
+progress::-moz-progress-bar {
+  background-color: var(
+    --yellow
+  ); /* Firefox applique la couleur de la barre remplie directement ici */
+  border-radius: 12.5px;
+  transition: width 0.5s ease-in-out;
+}
+/* Extra-Skills */
+.extra-skills i {
+  color: var(--yellow);
+}
+/* Download Resume */
+.resume {
+  background-color: var(--yellow);
+}
+h1 span {
+  color: var(--yellow);
+}
+.profil-pro {
+  height: 100%;
+}
+.hire-me {
+  background-color: var(--yellow);
+}
+/* Contact Form */
+form input[type="text"],
+form input[type="email"],
+textarea {
+  width: 100%;
+  border: none;
+  padding: 10px;
+  background-color: var(--light-blue);
+  outline: none;
+}
+form label {
+  margin: 20px 0 0 0;
+  font-size: 1.2rem;
+}
+.icon-box {
+  background-color: var(--yellow);
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin: 0 auto;
+  line-height: 40px; /* Centers content vertically */
+  border-radius: 50%; /* Creates a circle */
+  font-size: 1.3rem;
+}
+.section-card {
+  background-color: #ffffff;
+  padding: 2.5rem 2rem; /* Espace interne pour la carte */
+}
+.title-primary {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.date-badge {
+  background-color: var(
+    --yellow
+  ); /* Utilise la couleur 'warning' de Bootstrap */
+  color: #212529; /* Texte sombre pour un bon contraste */
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  white-space: nowrap; /* Empêche le badge de se couper */
+}
+.grid-3-cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+/* Media query pour les écrans de taille moyenne (tablettes, par exemple) */
+@media (max-width: 991.98px) {
+  /* Breakpoint 'lg' de Bootstrap */
+  .responsive-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 colonnes */
+  }
+}
+
+/* Media query pour les petits écrans (téléphones, par exemple) */
+@media (max-width: 575.98px) {
+  /* Breakpoint 'sm' de Bootstrap */
+  .responsive-grid {
+    grid-template-columns: repeat(1, 1fr); /* 1 colonne */
+  }
+}
+/* Filter projects */
+/* Style des boutons de filtre */
+.filter-controls button {
+  background-color: transparent;
+  border: none;
+  color: #6c757d;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-controls button:hover {
+  color: #0d6efd;
+}
+
+.filter-controls button.active {
+  font-weight: bold;
+  color: #0d6efd;
+  border-bottom: 2px solid #0d6efd;
+}
+
+/* Styles de la grille pour le filtrage */
+.grid-container {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem; /* Ajuste l'espacement entre les cartes */
+}
+
+.filtr-item {
+  /* Styles pour les éléments de la grille */
+  transition: transform 0.4s ease, opacity 0.4s ease, height 0.4s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 0.5rem;
+  background-color: #fff;
+  padding: 1rem;
+  flex-grow: 1; /* Permet aux cartes de prendre de la place */
+  flex-basis: calc(
+    33.333% - 1.5rem
+  ); /* Calcul pour une grille sur 3 colonnes */
+}
+
+/* Masque les éléments non filtrés */
+.filtr-item.hide {
+  opacity: 0;
+  transform: scale(0);
+  height: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.card {
+  border: none;
+  box-shadow: none; /* La boîte d'ombre est sur le conteneur .filtr-item */
+  border-radius: 0.5rem;
+}
+
+.card-img-top {
+  border-radius: 0.5rem;
+}
+
+/* Hover Effects */
+.card2 {
+  display: block;
+  top: 0px;
+  position: relative;
+  background-color: #f2f8f9;
+  border-radius: 4px;
+  text-decoration: none;
+  z-index: 0;
+  overflow: hidden;
+  border: 1px solid #f2f8f9;
+  &:hover {
+    transition: all 0.2s ease-out;
+    box-shadow: 0px 4px 8px rgba(38, 38, 38, 0.2);
+    top: -4px;
+    border: 1px solid var(--yellow);
+    p{color: var(--yellow)}
+  }
+  &:before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -16px;
+    right: -16px;
+    background: var(--yellow);
+    height: 32px;
+    width: 32px;
+    border-radius: 32px;
+    transform: scale(2);
+    transform-origin: 50% 50%;
+    transition: transform 0.15s ease-out;
+  }
+  &:hover:before {
+    transform: scale(2.15);
+  }
+}
+
+@keyframes blink {  
+  0% { color: #008000; }
+  100% { color: #ffb400; }
+}
+@-webkit-keyframes blink {
+  0% { color: #008000; }
+  100% { color: #ffb400; }
+}
+.blink {
+  letter-spacing: 1px;
+  -webkit-animation: blink 3s ease-in-out infinite;
+  -moz-animation: blink 3s ease-in-out infinite;
+  animation: blink 3s ease-in-out infinite;
+  font-weight: 500;
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+}

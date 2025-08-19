@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/index.css" />
+    <script async src="assets/js/filterizr.min.js"></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <!-- <nav class="position-absolute top-0 end-0">
+      <ul>
+        <li><a href="#accueil" class="nav-link">Accueil</a></li>
+        <li><a href="#projets" class="nav-link">Projets</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav> -->
+
+    <!-- Main Content -->
+    <main>
+      <div class="container">
+        <div class="row justify-content-between">
+          <!-- Profile -->
+          <div class="position-relative bg-white col-3">
+            <aside class="position-fixed bg-white">
+              <!-- Identity -->
+              <section class="text-center">
+                <img src="/assets/img/profile.jpg" alt="Profile" />
+                <hgroup>
+                  <h5 class="titillium-web-semibold fs-5">Georges MAH</h5>
+                  <p class="titillium-web-light fs-5">Front-end Developer</p>
+                </hgroup>
+                <menu
+                  class="d-flex align-items-center justify-content-between my-3"
+                >
+                  <li class="social-media">
+                    <a href="">
+                      <i class="bi bi-facebook"></i>
+                    </a>
+                  </li>
+                  <li class="social-media">
+                    <a href="">
+                      <i class="bi bi-instagram"></i>
+                    </a>
+                  </li>
+                  <li class="social-media">
+                    <a href="">
+                      <i class="bi bi-twitter"></i>
+                    </a>
+                  </li>
+                  <li class="social-media">
+                    <a href="">
+                      <i class="bi bi-linkedin"></i>
+                    </a>
+                  </li>
+                  <li class="social-media">
+                    <a href="">
+                      <i class="bi bi-youtube"></i>
+                    </a>
+                  </li>
+                  <li class="social-media">
+                    <a href="">
+                      <i class="bi bi-dribbble"></i>
+                    </a>
+                  </li>
+                </menu>
+                <hr class="border opacity-50" />
+              </section>
+              <!-- Personals Informations -->
+              <table class="table titillium-web-light">
+                <tbody>
+                  <tr>
+                    <td>Age</td>
+                    <td class="text-end">30</td>
+                  </tr>
+                  <tr>
+                    <td>Residence</td>
+                    <td class="text-end">BD</td>
+                  </tr>
+                  <tr>
+                    <td>Freelance</td>
+                    <td class="text-end text-success"><span class="blink">Disponible</span></td>
+                  </tr>
+                  <tr>
+                    <td>Address</td>
+                    <td class="text-end">Ile-de-France, Les Mureaux</td>
+                  </tr>
+                </tbody>
+              </table>
+              <hr class="border opacity-50" />
+              <!-- Languages -->
+              <section>
+                <h5 class="titillium-web-semibold fs-5">Languages</h5>
+                <div class="mt-3">
+                  <label for="french" class="d-flex justify-content-between"
+                    >Français
+                    <span>90%</span>
+                  </label>
+                  <progress id="french" value="90" max="100" class="w-100">
+                    32%
+                  </progress>
+                </div>
+                <div>
+                  <label for="english" class="d-flex justify-content-between"
+                    >Anglais
+                    <span>50%</span>
+                  </label>
+                  <progress id="english" value="50" max="100" class="w-100">
+                    32%
+                  </progress>
+                </div>
+                <div>
+                  <label for="spanish" class="d-flex justify-content-between"
+                    >Espagnol
+                    <span>40%</span>
+                  </label>
+                  <progress id="spanish" value="40" max="100" class="w-100">
+                    32%
+                  </progress>
+                </div>
+                <hr class="border opacity-50" />
+              </section>
+              <!-- Skills -->
+              <section>
+                <h5 class="titillium-web-semibold fs-5">Skills</h5>
+                <div class="mt-3">
+                  <label for="html" class="d-flex justify-content-between"
+                    >HTML
+                    <span>90%</span>
+                  </label>
+                  <progress id="html" value="90" max="100" class="w-100">
+                    32%
+                  </progress>
+                </div>
+                <div>
+                  <label for="css" class="d-flex justify-content-between"
+                    >CSS
+                    <span>85%</span>
+                  </label>
+                  <progress id="css" value="85" max="100" class="w-100">
+                    32%
+                  </progress>
+                </div>
+                <div>
+                  <label for="js" class="d-flex justify-content-between"
+                    >JavaScript
+                    <span>50%</span>
+                  </label>
+                  <progress id="js" value="40" max="100" class="w-100">
+                    32%
+                  </progress>
+                </div>
+                <div>
+                  <label for="php" class="d-flex justify-content-between"
+                    >PHP
+                    <span>40%</span>
+                  </label>
+                  <progress id="php" value="40" max="100" class="w-100">
+                    32%
+                  </progress>
+                </div>
+                <div>
+                  <label for="mysql" class="d-flex justify-content-between"
+                    >MySQL
+                    <span>40%</span>
+                  </label>
+                  <progress id="mysql" value="40" max="100" class="w-100">
+                    32%
+                  </progress>
+                </div>
+                <hr class="border opacity-50" />
+              </section>
+              <!-- Extra Skills -->
+              <!-- <section class="extra-skills titillium-web-extralight">
+              <h5 class="titillium-web-semibold fs-5">Extra Skills</h5>
+              <div class="mt-3">
+                <p>
+                  <i class="bi bi-copy"></i>
+                  &nbsp;Bootstrap, Materialize
+                </p>
+                <p>
+                  <i class="bi bi-copy"></i>
+                  &nbsp;Stylus, Sass, Less
+                </p>
+                <p>
+                  <i class="bi bi-copy"></i>
+                  &nbsp;Git & Github
+                </p>
+                <p>
+                  <i class="bi bi-copy"></i>
+                  &nbsp;React Js Knowledge
+                </p>
+              </div>
+              <hr class="border opacity-50" />
+            </section> -->
+              <!-- Download Resume -->
+              <!-- <div class="text-center p-3">
+              <a
+                href=""
+                download=""
+                class="resume py-2 px-4 text-uppercase text-black text-decoration-none titillium-web-semibold"
+                >download cv &nbsp;<i class="bi bi-download"></i
+              ></a>
+            </div> -->
+            </aside>
+          </div>
+          <!-- Professionnal Profil -->
+          <section class="col-8 profil-pro">
+            <article class="bg-white px-5">
+              <div class="row align-items-center">
+                <div class="col-8">
+                  <hgroup>
+                    <h1 class="fs-2 titillium-web-semibold">
+                      Je m'appelle Georges MAH <br />
+                      Je suis Dévelopeur web <span>Front-end</span> 
+                    </h1>
+                    <p class="mt-4">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Et, volutpat feugiat placerat lobortis. Natoque rutrum
+                      semper sed suspendisse nunc lectus. Lorem ipsum dolor sit
+                      amet, consectetur adipiscing elit. Et, volutpat feugiat
+                      placerat lobortis. Natoque rutrum semper sed suspendisse
+                      nunc lectus.
+                    </p>
+                  </hgroup>
+                  <!-- <div class="mt-5">
+                    <a
+                      href=""
+                      class="text-uppercase text-black text-decoration-none hire-me py-2 px-4"
+                      >hire me <i class="bi bi-arrow-right-short"></i
+                    ></a>
+                  </div> -->
+                  <div class="mt-5">
+                    <a
+                      href=""
+                      download=""
+                      class="resume py-2 px-4 text-uppercase text-black text-decoration-none titillium-web-semibold"
+                      >download cv &nbsp;<i class="bi bi-download"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <img
+                    src="/assets/img/profile_1.jpg"
+                    class="w-100"
+                    alt="Profile"
+                  />
+                </div>
+              </div>
+            </article>
+
+            <!-- Sections -->
+            <section id="app" class="mt-5"></section>
+          </section>
+
+          <!-- Navigation -->
+          <nav class="col-1 bg-white position-relative">
+            <menu
+              class="navigation position-fixed d-flex flex-column align-items-center h-100 gap-5"
+            >
+              <li class="social-media">
+                <a href="#services" class="nav-link active">
+                  <i class="bi bi-house-fill d-block"></i> Home
+                </a>
+              </li>
+              <li class="social-media">
+                <a href="#education" class="nav-link">
+                  <i class="bi bi-book-fill d-block"></i> Education
+                </a>
+              </li>
+              <li class="social-media">
+                <a href="#work" class="nav-link">
+                  <i class="bi bi-briefcase-fill d-block"></i> Works
+                </a>
+              </li>
+              <li class="social-media">
+                <a href="#projets" class="nav-link">
+                  <i class="bi bi-pen-fill d-block"></i> Portfolio
+                </a>
+              </li>
+              <li class="social-media">
+                <a href="#contact" class="nav-link">
+                  <i class="bi bi-chat-left-fill d-block"></i> Contact
+                </a>
+              </li>
+            </menu>
+          </nav>
+        </div>
+      </div>
+    </main>
+    <!-- Scripts -->
+    <script src="assets/js/index.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // Sélection des éléments du DOM
+        const filterControls = document.querySelector(".filter-controls");
+        const gridContainer = document.querySelector(".grid-container");
+        const portfolioItems = document.querySelectorAll(".filtr-item");
+
+        // Ajout d'un écouteur d'événement sur le conteneur des boutons
+        filterControls.addEventListener("click", (event) => {
+          // S'assurer que le clic a eu lieu sur un bouton
+          if (!event.target.matches("button")) {
+            return;
+          }
+
+          // Gestion de l'état actif des boutons
+          const currentActiveBtn = document.querySelector(
+            ".filter-controls button.active"
+          );
+          if (currentActiveBtn) {
+            currentActiveBtn.classList.remove("active");
+          }
+          event.target.classList.add("active");
+
+          // Récupérer la valeur du filtre
+          const filterValue = event.target.getAttribute("data-filter");
+
+          // Boucler sur tous les éléments du portfolio
+          portfolioItems.forEach((item) => {
+            const categories = item.getAttribute("data-category").split(" ");
+
+            // Vérifier si l'élément correspond au filtre
+            if (filterValue === "all" || categories.includes(filterValue)) {
+              // Si l'élément correspond, le montrer
+              item.classList.remove("hide");
+            } else {
+              // Sinon, le cacher
+              item.classList.add("hide");
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
